@@ -1,0 +1,377 @@
+<div class="dashboard">
+
+    <!-- Dashboard Header -->
+    <header class="dashboard-header">
+        <div class="welcome-section">
+            <span class="eyebrow">OVERVIEW</span>
+            <h1>Welcome back, Rizwan 👋</h1>
+            <p>Here's what's happening with your workforce today.</p>
+        </div>
+
+        <div class="header-actions">
+            <div class="date-display">
+                <i class="bi bi-calendar3"></i>
+                <span>December 2026</span>
+            </div>
+
+            <button class="primary-btn">
+                <i class="bi bi-plus-lg"></i>
+                Add Employee
+            </button>
+        </div>
+    </header>
+
+    <!-- Statistics Cards -->
+    <section class="stats-grid">
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <div class="stat-icon blue">
+                    <i class="bi bi-people"></i>
+                </div>
+                <span class="stat-trend positive">
+                    <i class="bi bi-arrow-up-right"></i> 12%
+                </span>
+            </div>
+            <div class="stat-info">
+                <p>Total Employees</p>
+                <h2>248</h2>
+                <span>Compared to last month</span>
+            </div>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <div class="stat-icon green">
+                    <i class="bi bi-person-check"></i>
+                </div>
+                <span class="stat-trend positive">
+                    <i class="bi bi-arrow-up-right"></i> 8.5%
+                </span>
+            </div>
+            <div class="stat-info">
+                <p>Active Employees</p>
+                <h2>221</h2>
+                <span>Currently working</span>
+            </div>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <div class="stat-icon orange">
+                    <i class="bi bi-calendar2-check"></i>
+                </div>
+                <span class="stat-trend neutral">Today</span>
+            </div>
+            <div class="stat-info">
+                <p>On Leave</p>
+                <h2>18</h2>
+                <span>Employees on leave</span>
+            </div>
+        </article>
+
+        <article class="stat-card">
+            <div class="stat-top">
+                <div class="stat-icon red">
+                    <i class="bi bi-person-x"></i>
+                </div>
+                <span class="stat-trend negative">
+                    <i class="bi bi-arrow-down-right"></i> 2%
+                </span>
+            </div>
+            <div class="stat-info">
+                <p>Inactive Employees</p>
+                <h2>9</h2>
+                <span>Currently inactive</span>
+            </div>
+        </article>
+
+    </section>
+
+    <!-- Main Dashboard Content -->
+    <section class="dashboard-content">
+
+        <!-- Attendance Overview -->
+        <div class="panel attendance-panel">
+
+            <div class="panel-header">
+                <div>
+                    <h3>Attendance Overview</h3>
+                    <p>Today's employee attendance summary</p>
+                </div>
+
+                <button class="icon-button" aria-label="More options">
+                    <i class="bi bi-three-dots"></i>
+                </button>
+            </div>
+
+            <div class="attendance-summary">
+
+                <div class="attendance-circle">
+                    <div class="circle-inner">
+                        <h2>89%</h2>
+                        <span>Attendance</span>
+                    </div>
+                </div>
+
+                <div class="attendance-details">
+
+                    <div class="attendance-item">
+                        <span class="legend green-bg"></span>
+                        <div>
+                            <p>Present</p>
+                            <h4>198</h4>
+                        </div>
+                    </div>
+
+                    <div class="attendance-item">
+                        <span class="legend orange-bg"></span>
+                        <div>
+                            <p>On Leave</p>
+                            <h4>18</h4>
+                        </div>
+                    </div>
+
+                    <div class="attendance-item">
+                        <span class="legend red-bg"></span>
+                        <div>
+                            <p>Absent</p>
+                            <h4>32</h4>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Department Overview -->
+        <div class="panel department-panel">
+
+            <div class="panel-header">
+                <div>
+                    <h3>Department Overview</h3>
+                    <p>Employee distribution by department</p>
+                </div>
+
+                <button class="icon-button" aria-label="More options">
+                    <i class="bi bi-three-dots"></i>
+                </button>
+            </div>
+
+            <div class="department-list">
+
+                <div class="department-item">
+                    <div class="department-info">
+                        <span>Engineering</span>
+                        <strong>85</strong>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill engineering"></div>
+                    </div>
+                </div>
+
+                <div class="department-item">
+                    <div class="department-info">
+                        <span>Sales & Marketing</span>
+                        <strong>56</strong>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill sales"></div>
+                    </div>
+                </div>
+
+                <div class="department-item">
+                    <div class="department-info">
+                        <span>Human Resources</span>
+                        <strong>24</strong>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill hr"></div>
+                    </div>
+                </div>
+
+                <div class="department-item">
+                    <div class="department-info">
+                        <span>Finance</span>
+                        <strong>32</strong>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill finance"></div>
+                    </div>
+                </div>
+
+                <div class="department-item">
+                    <div class="department-info">
+                        <span>Operations</span>
+                        <strong>51</strong>
+                    </div>
+                    <div class="progress-track">
+                        <div class="progress-fill operations"></div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Recent Employees -->
+    <section class="panel employees-panel">
+
+        <div class="panel-header employees-header">
+            <div>
+                <h3>Recent Employees</h3>
+                <p>Recently added employees to your organization</p>
+            </div>
+
+            <button class="secondary-btn">
+                View All
+                <i class="bi bi-arrow-right"></i>
+            </button>
+        </div>
+
+        <div class="table-wrapper">
+
+            <table class="employee-table">
+
+                <thead>
+                    <tr>
+                        <th>EMPLOYEE</th>
+                        <th>EMPLOYEE ID</th>
+                        <th>DEPARTMENT</th>
+                        <th>JOINING DATE</th>
+                        <th>STATUS</th>
+                        <th>ACTION</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>
+                            <div class="employee-profile">
+                                <div class="employee-avatar avatar-blue">AK</div>
+                                <div>
+                                    <strong>Arun Kumar</strong>
+                                    <span>arun@example.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>EMP-001</td>
+                        <td>Engineering</td>
+                        <td>02 Dec 2026</td>
+                        <td><span class="status-badge active">Active</span></td>
+                        <td><button class="row-action" aria-label="More actions"><i
+                                    class="bi bi-three-dots"></i></button></td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="employee-profile">
+                                <div class="employee-avatar avatar-purple">PS</div>
+                                <div>
+                                    <strong>Priya Sharma</strong>
+                                    <span>priya@example.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>EMP-002</td>
+                        <td>Human Resources</td>
+                        <td>28 Nov 2026</td>
+                        <td><span class="status-badge active">Active</span></td>
+                        <td><button class="row-action" aria-label="More actions"><i
+                                    class="bi bi-three-dots"></i></button></td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="employee-profile">
+                                <div class="employee-avatar avatar-orange">MA</div>
+                                <div>
+                                    <strong>Mohammed Ali</strong>
+                                    <span>mohammed@example.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>EMP-003</td>
+                        <td>Sales & Marketing</td>
+                        <td>25 Nov 2026</td>
+                        <td><span class="status-badge leave">On Leave</span></td>
+                        <td><button class="row-action" aria-label="More actions"><i
+                                    class="bi bi-three-dots"></i></button></td>
+                    </tr>
+
+                    <tr>
+                        <td>
+                            <div class="employee-profile">
+                                <div class="employee-avatar avatar-green">SK</div>
+                                <div>
+                                    <strong>Sneha Kumar</strong>
+                                    <span>sneha@example.com</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td>EMP-004</td>
+                        <td>Finance</td>
+                        <td>20 Nov 2026</td>
+                        <td><span class="status-badge active">Active</span></td>
+                        <td><button class="row-action" aria-label="More actions"><i
+                                    class="bi bi-three-dots"></i></button></td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </section>
+
+    <!-- Quick Actions -->
+    <section class="quick-actions-section">
+
+        <h3>Quick Actions</h3>
+
+        <div class="quick-actions-grid">
+
+            <button class="quick-action">
+                <div class="quick-icon blue">
+                    <i class="bi bi-person-plus"></i>
+                </div>
+                <div>
+                    <strong>Add Employee</strong>
+                    <span>Create a new employee record</span>
+                </div>
+                <i class="bi bi-arrow-up-right action-arrow"></i>
+            </button>
+
+            <button class="quick-action">
+                <div class="quick-icon purple">
+                    <i class="bi bi-building"></i>
+                </div>
+                <div>
+                    <strong>Departments</strong>
+                    <span>Manage company departments</span>
+                </div>
+                <i class="bi bi-arrow-up-right action-arrow"></i>
+            </button>
+
+            <button class="quick-action">
+                <div class="quick-icon orange">
+                    <i class="bi bi-file-earmark-bar-graph"></i>
+                </div>
+                <div>
+                    <strong>Generate Report</strong>
+                    <span>View employee reports</span>
+                </div>
+                <i class="bi bi-arrow-up-right action-arrow"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+</div>

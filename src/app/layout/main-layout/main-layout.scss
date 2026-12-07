@@ -1,0 +1,16 @@
+.app-container {
+    display: flex;
+    width: 100%;
+    min-height: calc(100vh - 86px);
+}
+
+app-sidebar {
+    flex: 0 0 260px;
+}
+
+.main-content {
+    flex: 1;
+    min-width: 0;
+    padding: 25px;
+    background: #f8fafc;
+}
